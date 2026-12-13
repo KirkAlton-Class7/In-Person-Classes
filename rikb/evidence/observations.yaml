@@ -1,0 +1,92 @@
+---
+observations:
+  - id: EVID-001
+    type: git_metadata
+    source_id: SRC-001
+    quote_or_summary: The source revision contains 8095 regular tracked files.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-002
+    type: documentation
+    source_id: SRC-002
+    quote_or_summary: Project README is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-003
+    type: manifest
+    source_id: SRC-003
+    quote_or_summary: Python project manifest is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-004
+    type: manifest
+    source_id: SRC-004
+    quote_or_summary: Maven project manifest is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-005
+    type: manifest
+    source_id: SRC-005
+    quote_or_summary: Node package manifest is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-006
+    type: manifest
+    source_id: SRC-006
+    quote_or_summary: Python requirements is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-007
+    type: test
+    source_id: SRC-007
+    quote_or_summary: Test source file is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-008
+    type: test
+    source_id: SRC-008
+    quote_or_summary: Test source file is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-009
+    type: container
+    source_id: SRC-009
+    quote_or_summary: Container build definition is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-010
+    type: build
+    source_id: SRC-010
+    quote_or_summary: Make targets is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-011
+    type: automation
+    source_id: SRC-011
+    quote_or_summary: Automation script is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-012
+    type: security_policy
+    source_id: SRC-012
+    quote_or_summary: Security policy document is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-013
+    type: contributor_guide
+    source_id: SRC-013
+    quote_or_summary: Contributor guidance is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-014
+    type: subproject_docs
+    source_id: SRC-014
+    quote_or_summary: Subproject README is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High
+  - id: EVID-015
+    type: subproject_docs
+    source_id: SRC-015
+    quote_or_summary: Subproject README is present at the cited revision.
+    observed_at: '2026-12-13T19:41:17Z'
+    confidence: High

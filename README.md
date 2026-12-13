@@ -31,3 +31,8 @@ Asheville NC Meetup - https://www.meetup.com/silicondojo-asheville/
 Online Meetup - https://www.meetup.com/silicon-dojo-free-technology-education/
 
 My LinkedIn - https://www.linkedin.com/in/eli-etherton-a15362211/
+
+
+## Personal branch
+
+[Python MCP classroom work](repository-structure.md) lists the starting files for this work on kirk-alton.

@@ -1,0 +1,43 @@
+---
+id: REPO-001
+type: repository
+name: In-Person-Classes
+purpose: The first-pass source inventory establishes package-based project, test sources,
+  container definitions.
+repository_type:
+  - package-based project
+  - test sources
+  - container definitions
+languages_by_file_extension:
+  C++: 1818
+  C: 525
+  Python: 497
+  Java: 123
+  HTML: 112
+  Markdown: 57
+  JavaScript: 42
+  Swift: 32
+  Shell: 15
+  YAML: 11
+source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+  - EVID-008
+  - EVID-009
+  - EVID-010
+  - EVID-011
+  - EVID-012
+  - EVID-013
+  - EVID-014
+  - EVID-015
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

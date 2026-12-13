@@ -1,0 +1,100 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: manifest
+    name: Python project manifest
+    repo_relative_path: MCP - Model Context Protocol/pyproject.toml
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: manifest
+    name: Maven project manifest
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/platforms/maven/pom.xml
+    evidence:
+      - EVID-004
+    file_id: FILE-003
+  - id: COMP-004
+    type: manifest
+    name: Node package manifest
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/js/perf/package.json
+    evidence:
+      - EVID-005
+    file_id: FILE-004
+  - id: COMP-005
+    type: manifest
+    name: Python requirements
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/samples/dnn/dnn_model_runner/dnn_conversion/requirements.txt
+    evidence:
+      - EVID-006
+    file_id: FILE-005
+  - id: COMP-006
+    type: test
+    name: Test source file
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/doc/pattern_tools/test_charuco_board.py
+    evidence:
+      - EVID-007
+    file_id: FILE-006
+  - id: COMP-007
+    type: test
+    name: Test source file
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/python/test/test_dft.py
+    evidence:
+      - EVID-008
+    file_id: FILE-007
+  - id: COMP-008
+    type: container
+    name: Container build definition
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/videoio/misc/plugin_gstreamer/Dockerfile
+    evidence:
+      - EVID-009
+    file_id: FILE-008
+  - id: COMP-009
+    type: build
+    name: Make targets
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/samples/cpp/example_cmake/Makefile
+    evidence:
+      - EVID-010
+    file_id: FILE-009
+  - id: COMP-010
+    type: automation
+    name: Automation script
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/videoio/misc/plugin_gstreamer/build.sh
+    evidence:
+      - EVID-011
+    file_id: FILE-010
+  - id: COMP-011
+    type: security_policy
+    name: Security policy document
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/SECURITY.md
+    evidence:
+      - EVID-012
+    file_id: FILE-011
+  - id: COMP-012
+    type: contributor_guide
+    name: Contributor guidance
+    repo_relative_path: AI At the Edge with Raspberry Pi/opencv-4.12.0/CONTRIBUTING.md
+    evidence:
+      - EVID-013
+    file_id: FILE-012
+  - id: COMP-013
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: Letting AI Out of the Box/readme.md
+    evidence:
+      - EVID-014
+    file_id: FILE-013
+  - id: COMP-014
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: MCP - Model Context Protocol/README.md
+    evidence:
+      - EVID-015
+    file_id: FILE-014

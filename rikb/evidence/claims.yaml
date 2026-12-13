@@ -1,0 +1,212 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-002
+    statement: Python project manifest is tracked at MCP - Model Context Protocol/pyproject.toml.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-003
+    statement: Maven project manifest is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/platforms/maven/pom.xml.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-004
+    statement: Node package manifest is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/js/perf/package.json.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-005
+    evidence_ids:
+      - EVID-005
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-005
+    statement: Python requirements is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/samples/dnn/dnn_model_runner/dnn_conversion/requirements.txt.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-006
+    evidence_ids:
+      - EVID-006
+    verification_ids:
+      - VERIF-005
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-006
+    statement: Test source file is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/doc/pattern_tools/test_charuco_board.py.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-007
+    evidence_ids:
+      - EVID-007
+    verification_ids:
+      - VERIF-006
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-007
+    statement: Test source file is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/python/test/test_dft.py.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-008
+    evidence_ids:
+      - EVID-008
+    verification_ids:
+      - VERIF-007
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-008
+    statement: Container build definition is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/videoio/misc/plugin_gstreamer/Dockerfile.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-009
+    evidence_ids:
+      - EVID-009
+    verification_ids:
+      - VERIF-008
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-009
+    statement: Make targets is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/samples/cpp/example_cmake/Makefile.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-010
+    evidence_ids:
+      - EVID-010
+    verification_ids:
+      - VERIF-009
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-010
+    statement: Automation script is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/modules/videoio/misc/plugin_gstreamer/build.sh.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-011
+    evidence_ids:
+      - EVID-011
+    verification_ids:
+      - VERIF-010
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-011
+    statement: Security policy document is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/SECURITY.md.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-012
+    evidence_ids:
+      - EVID-012
+    verification_ids:
+      - VERIF-011
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-012
+    statement: Contributor guidance is tracked at AI At the Edge with Raspberry Pi/opencv-4.12.0/CONTRIBUTING.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-013
+    evidence_ids:
+      - EVID-013
+    verification_ids:
+      - VERIF-012
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-013
+    statement: Subproject README is tracked at Letting AI Out of the Box/readme.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-014
+    evidence_ids:
+      - EVID-014
+    verification_ids:
+      - VERIF-013
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-014
+    statement: Subproject README is tracked at MCP - Model Context Protocol/README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-015
+    evidence_ids:
+      - EVID-015
+    verification_ids:
+      - VERIF-014
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+  - id: CLAIM-015
+    statement: The source revision contains 8095 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-015
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:17Z'
+      valid_for_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321

@@ -1,0 +1,20 @@
+---
+fork: KirkAlton-Class7/In-Person-Classes
+branch: kirk-alton
+fork_source_commit: c7a2cf40193846bdcf70d72827869ccfb7625321
+parent_repository: SiliconDojo/In-Person-Classes
+parent_main_at_review: 79076c04c71fbac5025b2da5cbcb2c02c122ab8d
+sources:
+- repo_relative_path: MCP - Model Context Protocol/pyproject.toml
+  git_blob: 81b1feb669cece6554b05277c417706a221fdc88
+  description: The lesson declares its package and Python 3.13 or newer here.
+- repo_relative_path: MCP - Model Context Protocol/uv.lock
+  git_blob: 395b4ae78ab3da70e3b21fac46ed6149ee15a4cd
+  description: The uv lockfile records resolved dependencies for the lesson.
+- repo_relative_path: MCP - Model Context Protocol/mcp-client.py
+  git_blob: 1c9471c4a5ff375ff88974f0f7accea85ed531c1
+  description: The client selects a server script, connects over standard input and
+    output, and lists available tools.
+- repo_relative_path: MCP - Model Context Protocol/mcp-server-system-health.py
+  git_blob: 8be57e6f018a6f90244d8170b2e93b26d4005d60
+  description: The server selected by the sample client provides system health tools.
