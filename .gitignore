@@ -2,3 +2,6 @@
 .DS_Store
 .~lock.*
 .env
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
